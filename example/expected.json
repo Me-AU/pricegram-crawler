@@ -1,0 +1,22 @@
+[
+  {
+    "store": "elm",
+    "source": "elm/beam.html",
+    "raw_code": "BM 20",
+    "model": "BM20",
+    "price": 5100,
+    "delivery": 0,
+    "total": 5100,
+    "warranty": null
+  },
+  {
+    "store": "arc",
+    "source": "arc/lamp.html",
+    "raw_code": "BM-20",
+    "model": "BM20",
+    "price": 4950,
+    "delivery": 300,
+    "total": 5250,
+    "warranty": "1 year"
+  }
+]
