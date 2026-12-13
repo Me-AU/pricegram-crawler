@@ -1,5 +1,7 @@
 # Pricegram crawler
 
+As the data engineer on Pricegram’s founding team, I designed how retailer listings would become comparable offers. I built store-specific crawlers and separated product discovery from detail extraction so a change to one site could be handled independently.
+
 **Which shop is cheaper once delivery is included?** Arc Supply lists the lamp for PKR 4,950. Elm Market lists it for PKR 5,100. Adding Arc’s PKR 300 delivery charge reverses the order. Elm’s warranty field is missing, so the comparison leaves it unknown.
 
 [![Fictional Beam Mini comparison. Elm Market costs 5,100 delivered and Arc Supply costs 5,250.](example/comparison.png)](example/comparison.html)
@@ -24,7 +26,7 @@ The [fixture parser](example/compare.py) and [report generator](example/report.p
 
 ## The team project
 
-I was the data engineer on [Pricegram’s founding team](https://github.com/Me-AU/pricegram). We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33). I helped separate link discovery from product details, organize retailer-specific code and handle collection failures. See my changes to [script structure](https://github.com/Me-AU/pricegram-crawler/commit/3a8cd28), [error handling](https://github.com/Me-AU/pricegram-crawler/commit/89dda3a) and [driver setup](https://github.com/Me-AU/pricegram-crawler/commit/86be35b).
+Our [five-person founding team](https://github.com/Me-AU/pricegram) reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33). See my changes to [script structure](https://github.com/Me-AU/pricegram-crawler/commit/3a8cd28), [error handling](https://github.com/Me-AU/pricegram-crawler/commit/89dda3a) and [driver setup](https://github.com/Me-AU/pricegram-crawler/commit/86be35b).
 
 | Retailer | Example |
 |---|---|
