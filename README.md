@@ -1,10 +1,14 @@
 # Pricegram crawler
 
-I built Pricegram’s crawler pipeline as the founding team’s data engineer. I worked with the team on the comparison product, then translated what shoppers needed into the fields we collected from each store. The [retailer code](#the-team-project) shows how I split catalog discovery from extracting each listing. The offline example follows those fields through to a purchase decision.
+One retailer puts a model number in a specifications table. Another puts it in the listing title. A shopper still expects the two offers to appear side by side.
+
+As Pricegram’s founding data engineer I designed how our comparison product would collect and represent offers. I separated catalog discovery from product parsing and built retailer-specific crawlers. [Inspect the original scripts](#the-team-project) or **[compare two fictional offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)**.
+
+[![Python tests](https://github.com/Me-AU/pricegram-crawler/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/pricegram-crawler/actions/workflows/tests.yml)
 
 **Which shop is cheaper once delivery is included?** Arc Supply lists the lamp for PKR 4,950. Elm Market lists it for PKR 5,100. Adding Arc’s PKR 300 delivery charge reverses the order. Elm’s warranty field is missing, so the comparison leaves it unknown.
 
-[![Fictional Beam Mini comparison. Elm Market costs 5,100 delivered and Arc Supply costs 5,250.](example/comparison.png)](example/comparison.html)
+[![Fictional Beam Mini comparison. Elm Market costs 5,100 delivered and Arc Supply costs 5,250.](example/comparison.png)](https://me-au.github.io/engineering-case-studies/price.html)
 
 [Save the comparison](example/comparison.html) and open the HTML file locally. Switch between **Item only** and **With delivery**. The example uses two invented shops.
 
