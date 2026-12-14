@@ -1,6 +1,6 @@
 # Pricegram crawler
 
-As the data engineer on Pricegram’s founding team, I designed how retailer listings would become comparable offers. I built store-specific crawlers and separated product discovery from detail extraction so a change to one site could be handled independently.
+I built Pricegram’s crawler pipeline as the founding team’s data engineer. I worked with the team on the comparison product, then translated what shoppers needed into the fields we collected from each store. The [retailer code](#the-team-project) shows how I split catalog discovery from extracting each listing. The offline example follows those fields through to a purchase decision.
 
 **Which shop is cheaper once delivery is included?** Arc Supply lists the lamp for PKR 4,950. Elm Market lists it for PKR 5,100. Adding Arc’s PKR 300 delivery charge reverses the order. Elm’s warranty field is missing, so the comparison leaves it unknown.
 
