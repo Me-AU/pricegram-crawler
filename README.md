@@ -1,12 +1,14 @@
 # Pricegram crawler
 
-I built Pricegram’s data pipeline for five Pakistani retailers. A model number could be in one shop’s title and another shop’s specification table. Each store needed its own parser before we could compare the offers.
+One store puts a model number in the title. Another puts it in the specification table. A shopper comparing the two needs to find both listings under the same model.
 
-As the founding team’s data engineer, I separated catalog discovery from product extraction so I could work on each stage independently. [Inspect the original scripts](#the-team-project) or **[compare two fictional offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)**.
+As Pricegram’s founding data engineer, I built product discovery and extraction for five Pakistani retailers. I kept catalog navigation separate from the code that reads each product page. When a store rearranged its specifications, the list of links was still useful.
+
+**[Inspect the original scripts](#the-team-project)** · [See how search and comparison fit together](https://me-au.github.io/engineering-case-studies/story-pricegram.html) · [Compare two fictional offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
 [![Python tests](https://github.com/Me-AU/pricegram-crawler/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/pricegram-crawler/actions/workflows/tests.yml)
 
-**Which shop is cheaper once delivery is included?** Arc Supply lists the lamp for PKR 4,950. Elm Market lists it for PKR 5,100. Adding Arc’s PKR 300 delivery charge reverses the order. Elm’s warranty field is missing, so the comparison leaves it unknown.
+**Which fictional shop is cheaper once delivery is included?** Arc Supply lists the lamp for PKR 4,950. Elm Market lists it for PKR 5,100. Adding Arc’s PKR 300 delivery charge reverses the order. Elm’s warranty field is missing, so the comparison leaves it unknown.
 
 [![Fictional Beam Mini comparison. Elm Market costs 5,100 delivered and Arc Supply costs 5,250.](example/comparison.png)](https://me-au.github.io/engineering-case-studies/price.html)
 
@@ -31,6 +33,10 @@ The [fixture parser](example/compare.py) and [report generator](example/report.p
 ## The team project
 
 Our [five-person founding team](https://github.com/Me-AU/pricegram) reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33). See my changes to [script structure](https://github.com/Me-AU/pricegram-crawler/commit/3a8cd28), [error handling](https://github.com/Me-AU/pricegram-crawler/commit/89dda3a) and [driver setup](https://github.com/Me-AU/pricegram-crawler/commit/86be35b).
+
+For a complete path through the original code, start with Czone. The catalog script writes a link file per category. In the product script, `scrape_product_details` returns the offer and a set of highlights. The next function, `extract_specifications`, interprets those highlights for the category. The script joins both parts in the JSON record.
+
+One field matters when reusing that output. Czone’s parser sets `delivery_fee` to `None`. In the independent example above, Elm explicitly charges zero. Only the second value gives us enough information to calculate a delivered price from the item price alone.
 
 | Retailer | Example |
 |---|---|
