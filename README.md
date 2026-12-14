@@ -1,8 +1,8 @@
 # Pricegram crawler
 
-One retailer puts a model number in a specifications table. Another puts it in the listing title. A shopper still expects the two offers to appear side by side.
+I built Pricegram’s data pipeline for five Pakistani retailers. A model number could be in one shop’s title and another shop’s specification table. Each store needed its own parser before we could compare the offers.
 
-As Pricegram’s founding data engineer I designed how our comparison product would collect and represent offers. I separated catalog discovery from product parsing and built retailer-specific crawlers. [Inspect the original scripts](#the-team-project) or **[compare two fictional offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)**.
+As the founding team’s data engineer, I separated catalog discovery from product extraction so I could work on each stage independently. [Inspect the original scripts](#the-team-project) or **[compare two fictional offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)**.
 
 [![Python tests](https://github.com/Me-AU/pricegram-crawler/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/pricegram-crawler/actions/workflows/tests.yml)
 
