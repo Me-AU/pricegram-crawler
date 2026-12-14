@@ -1,8 +1,8 @@
 # Pricegram crawler
 
-One store puts a model number in the title. Another puts it in the specification table. A shopper comparing the two needs to find both listings under the same model.
+For [Pricegram](https://github.com/Me-AU/pricegram), I designed the collection pipeline behind a single product search across Czone, TechGlobe, Daraz, MegaPK and PriceOye. Each retailer described models, specifications and warranties differently.
 
-As Pricegram’s founding data engineer, I built product discovery and extraction for five Pakistani retailers. I kept catalog navigation separate from the code that reads each product page. When a store rearranged its specifications, the list of links was still useful.
+I co-designed the shopping experience with the founding team and built the retailer integrations. I separated catalog navigation from product parsing so a change in one store’s layout didn’t invalidate the product links we had already collected.
 
 **[Inspect the original scripts](#the-team-project)** · [See how search and comparison fit together](https://me-au.github.io/engineering-case-studies/story-pricegram.html) · [Compare two fictional offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
