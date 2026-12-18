@@ -1,6 +1,6 @@
 # Pricegram crawler
 
-For [Pricegram](https://github.com/Me-AU/pricegram), I designed the collection pipeline behind a single product search across Czone, TechGlobe, Daraz, MegaPK and PriceOye. Each retailer described models, specifications and warranties differently.
+A laptop can disappear from search when a store moves the model number out of its title. I designed the [Pricegram](https://github.com/Me-AU/pricegram) collection pipeline around the different ways Czone, TechGlobe, Daraz, MegaPK and PriceOye published models, specifications and warranties.
 
 I co-designed the shopping experience with the founding team and built the retailer integrations. I separated catalog navigation from product parsing so a change in one store’s layout didn’t invalidate the product links we had already collected.
 
