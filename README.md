@@ -1,10 +1,10 @@
 # Pricegram crawler
 
-An empty delivery fee can turn an ordinary offer into the cheapest one if a comparison engine reads it as zero. The Czone parser leaves that field unset.
+I built the retailer integrations behind [Pricegram](https://github.com/Me-AU/pricegram), a comparison search for Pakistani shoppers. Czone, TechGlobe, Daraz, MegaPK and PriceOye each published specifications, model numbers and warranties differently.
 
-I built the [Pricegram](https://github.com/Me-AU/pricegram) integrations for Czone, TechGlobe, Daraz, MegaPK and PriceOye. Each store published model numbers, specifications and warranties in a different format.
+I co-designed the shopping experience with the founding team. I split collection into two jobs so I could revise a store’s parser after a layout change and reuse the product links we already had. Follow Czone’s [catalog discovery](Scraping/Czone/fetch_links.py) into the [product parser](Scraping/Czone/product_scraper.py) to see how the scripts turn a listing into a JSON record.
 
-I co-designed the shopping experience with the founding team. I separated catalog navigation from product parsing so a change in one store’s layout didn’t invalidate the product links we had already collected.
+One field can change which shop looks cheapest. The Czone parser leaves the delivery fee unset. Treating that as free delivery would give an offer with missing information an advantage.
 
 **[Inspect the original scripts](#the-team-project)** · [See how search and comparison fit together](https://me-au.github.io/engineering-case-studies/story-pricegram.html) · [Compare two fictional offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
