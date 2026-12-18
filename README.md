@@ -1,8 +1,10 @@
 # Pricegram crawler
 
-A laptop can disappear from search when a store moves the model number out of its title. I designed the [Pricegram](https://github.com/Me-AU/pricegram) collection pipeline around the different ways Czone, TechGlobe, Daraz, MegaPK and PriceOye published models, specifications and warranties.
+An empty delivery fee can turn an ordinary offer into the cheapest one if a comparison engine reads it as zero. The Czone parser leaves that field unset.
 
-I co-designed the shopping experience with the founding team and built the retailer integrations. I separated catalog navigation from product parsing so a change in one store’s layout didn’t invalidate the product links we had already collected.
+I built the [Pricegram](https://github.com/Me-AU/pricegram) integrations for Czone, TechGlobe, Daraz, MegaPK and PriceOye. Each store published model numbers, specifications and warranties in a different format.
+
+I co-designed the shopping experience with the founding team. I separated catalog navigation from product parsing so a change in one store’s layout didn’t invalidate the product links we had already collected.
 
 **[Inspect the original scripts](#the-team-project)** · [See how search and comparison fit together](https://me-au.github.io/engineering-case-studies/story-pricegram.html) · [Compare two fictional offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
