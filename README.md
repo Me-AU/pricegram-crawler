@@ -1,12 +1,10 @@
-# Pricegram · Building a comparable product catalog across five stores
+# Pricegram crawler
 
-<a name="pricegram-crawler"></a>
+I built the retailer integrations behind [Pricegram](https://github.com/Me-AU/pricegram), a comparison search for Pakistani shoppers. Czone, TechGlobe, Daraz, MegaPK and PriceOye each published specifications, model numbers and warranties differently.
 
-A retailer may put a laptop’s model number in the title while another buries it in a specifications table. Missing that identifier can make two different machines look like competing offers for the same product.
+I co-designed the shopping experience with the founding team. I split collection into two jobs so I could revise a store’s parser after a layout change and reuse the product links we already had. Follow Czone’s [catalog discovery](Scraping/Czone/fetch_links.py) into the [product parser](Scraping/Czone/product_scraper.py) to see how the scripts turn a listing into a JSON record.
 
-As founding data engineer at [Pricegram](https://github.com/Me-AU/pricegram), I co-designed the shopping experience and built integrations for Czone, TechGlobe, Daraz, MegaPK and PriceOye. I separated [catalog discovery](Scraping/Czone/fetch_links.py) from [product parsing](Scraping/Czone/product_scraper.py) so I could reuse saved product links when a store changed its layout.
-
-The Czone scripts show how a listing becomes a JSON record. They leave the delivery fee unset. Reading that blank as free delivery would give Czone a price advantage the store never promised.
+One field can change which shop looks cheapest. The Czone parser leaves the delivery fee unset. Treating that as free delivery would give an offer with missing information an advantage.
 
 **[Inspect the original scripts](#the-team-project)** · [See how search and comparison fit together](https://me-au.github.io/engineering-case-studies/story-pricegram.html) · [Compare two fictional offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
