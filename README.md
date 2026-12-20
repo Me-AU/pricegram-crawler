@@ -34,6 +34,8 @@ The [fixture parser](example/compare.py) and [report generator](example/report.p
 
 ## The team project
 
+In our 2024 [Pricegram quality study](https://github.com/Me-AU/pricegram#testing-pricegram), we tested page-count boundaries and invalid input. Mock browser calls and file writes let us check these behaviors independently of store availability. The public comparison above is a separate, reproducible example.
+
 Our [five-person founding team](https://github.com/Me-AU/pricegram) reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33). See my changes to [script structure](https://github.com/Me-AU/pricegram-crawler/commit/3a8cd28), [error handling](https://github.com/Me-AU/pricegram-crawler/commit/89dda3a) and [driver setup](https://github.com/Me-AU/pricegram-crawler/commit/86be35b).
 
 For a complete path through the original code, start with Czone. The catalog script writes a link file per category. In the product script, `scrape_product_details` returns the offer and a set of highlights. The next function, `extract_specifications`, interprets those highlights for the category. The script joins both parts in the JSON record.
