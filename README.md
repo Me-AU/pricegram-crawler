@@ -1,6 +1,6 @@
 # Pricegram crawler
 
-I built the retailer integrations behind [Pricegram](https://github.com/Me-AU/pricegram), a comparison search for Pakistani shoppers. Czone, TechGlobe, Daraz, MegaPK and PriceOye each published specifications, model numbers and warranties differently.
+I co-developed [Pricegram](https://github.com/Me-AU/pricegram), a comparison service for Pakistani shoppers. I built all five retailer integrations. Czone, TechGlobe, Daraz, MegaPK and PriceOye each published specifications, model numbers and warranties differently.
 
 I co-designed the shopping experience with the founding team. I split collection into two jobs so I could revise a store’s parser after a layout change and reuse the product links we already had. Follow Czone’s [catalog discovery](Scraping/Czone/fetch_links.py) into the [product parser](Scraping/Czone/product_scraper.py) to see how the scripts turn a listing into a JSON record.
 
