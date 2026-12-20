@@ -6,13 +6,15 @@ I co-designed the shopping experience with the founding team. A layout change sh
 
 One field can change which shop looks cheapest. The Czone parser leaves the delivery fee unset. Treating that as free delivery would give an offer with missing information an advantage.
 
-**[Inspect the original scripts](#the-team-project)** · [See how search and comparison fit together](https://me-au.github.io/engineering-case-studies/story-pricegram.html) · [Compare two fictional offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
+**[Inspect the original scripts](#the-team-project)** · [See how search and comparison fit together](https://me-au.github.io/engineering-case-studies/story-pricegram.html) · [Compare laptop offers in your browser](https://me-au.github.io/engineering-case-studies/price.html)
 
 [![Python tests](https://github.com/Me-AU/pricegram-crawler/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/pricegram-crawler/actions/workflows/tests.yml)
 
+The [interactive shopping example](https://me-au.github.io/engineering-case-studies/story-pricegram.html#shortlist) follows one fictional laptop. The offline extraction exercise below uses a desk lamp so you can inspect the saved HTML, parser and output together.
+
 **Which fictional shop is cheaper once delivery is included?** Arc Supply lists the lamp for PKR 4,950. Elm Market lists it for PKR 5,100. Adding Arc’s PKR 300 delivery charge reverses the order. Elm’s warranty field is missing, so the comparison leaves it unknown.
 
-[![Fictional Beam Mini comparison. Elm Market costs 5,100 delivered and Arc Supply costs 5,250.](example/comparison.png)](https://me-au.github.io/engineering-case-studies/price.html)
+[![Fictional Beam Mini comparison. Elm Market costs 5,100 delivered and Arc Supply costs 5,250.](example/comparison.png)](example/comparison.png)
 
 [Save the comparison](example/comparison.html) and open the HTML file locally. Switch between **Item only** and **With delivery**. The example uses two invented shops.
 
