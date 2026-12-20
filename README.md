@@ -2,7 +2,7 @@
 
 I co-developed [Pricegram](https://github.com/Me-AU/pricegram), a comparison service for Pakistani shoppers. I built all five retailer integrations. Czone, TechGlobe, Daraz, MegaPK and PriceOye each published specifications, model numbers and warranties differently.
 
-I co-designed the shopping experience with the founding team. I split collection into two jobs so I could revise a store’s parser after a layout change and reuse the product links we already had. Follow Czone’s [catalog discovery](Scraping/Czone/fetch_links.py) into the [product parser](Scraping/Czone/product_scraper.py) to see how the scripts turn a listing into a JSON record.
+I co-designed the shopping experience with the founding team. A layout change should only affect one store. I split collection into two jobs so I could revise a store’s parser after a layout change and reuse the product links we already had. Follow Czone’s [catalog discovery](Scraping/Czone/fetch_links.py) into the [product parser](Scraping/Czone/product_scraper.py) to see how the scripts turn a listing into a JSON record.
 
 One field can change which shop looks cheapest. The Czone parser leaves the delivery fee unset. Treating that as free delivery would give an offer with missing information an advantage.
 
